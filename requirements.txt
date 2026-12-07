@@ -1,0 +1,8 @@
+gdown
+rembg[cpu]
+opencv-python-headless
+numpy
+scipy
+pillow
+fonttools
+brotli
