@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+source-media/
+tools/venv/
+tools/__pycache__/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+
+# local only: raw inputs, references and working notes
+/docs/
+/reference*.png
+/pranav photo *.jpeg
+/resume pranav.pdf
+/*.html
